@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="icons8-personal-32.png" type="image.png"> 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <title>Juan pablo</title>
+</head>
+<body>
+    <!-- menu horizontal -->
+    <nav class="menu-horizontal">
+        <ul>
+        <li> <a href="#"> sobre </a> </li>
+        <li> <a href="#"> projetos </a> </li>
+        <li> <a href="#"> habilidades </a> </li>
+        <li> <a href="#"> contato </a> </li>
+        <li> <a href="#"> modo </a> </li>
+        </ul>
+    </nav>
+
+<h1> sobre mim</h1>
+
+<div class="container">
+    <div class="sobremim">
+    <img src="WhatsApp Image 2025-09-24 at 16.42.23.jpeg" width="150" height="150">
+        <h3> olá, meu nome é Juan e estou cursando téc. informática para internet no senai, e nesse site fala sobre mim e sobre o que aprendi no curso</h3>
+</div>
+
+<div class="sobremim2">
+<h1> contato rápido</h1> <h3> telefone: (61) 8189-2161 <br> local: Brasília, DF </h3>
+</div>
+</div>
+
+
+<h1> portfólio</h1>
+
+    <div class="projetos">
+        <div class="projeto1">
+            <h1> projeto 1</h1>
+            <img src="6c240059-77ef-44ac-bc60-ed235b71603e.png" width="500" height="400">
+            <h3> esse é o meu primeiro projeto <br> nele eu aprendi a usar tags básicas de html e css <h3>
+        </div>
+
+        <div class="projeto2">
+            <h1> projeto 2</h1>
+            <img src="printizin (1).png" width="500" height="500">
+            <h3> nesse projeto eu aprendi a usar mais tags de html e css <br> e também aprendi a usar o flexbox <h3>
+        </div>
+
+        <div class="projeto3">
+            <h1> projeto 3</h1>
+            <img src="capppp.png" width="600" height="500">
+            <h3> nesse projeto eu aprendi coisas básicas <br> como por exemplo criar um site <h3>
+        </div>
+
+<h1> habilidades</h1>
+
+<div class="skills">
+    <div class="tag html"><span class="emoji">🟥</span> HTML (intermediário)</div>
+    <div class="tag css"><span class="emoji">🎨</span> CSS (intermediário)</div>
+    <div class="tag js"><span class="emoji">⚡</span> Word (intermediário)</div>
+    <div class="tag react"><span class="emoji">⚛️</span> canva (avançado)</div>
+    <div class="tag git"><span class="emoji">🛠️</span> Excel (intermediário)</div>
+  </div>
+
+
+<header>
+    <h1>login</h1>
+    <p>insira suas informações para fazer login</p>
+  </header>
+
+  <main>
+    <form action="/cadastrar" method="post" autocomplete="on">
+      <!-- DADOS PESSOAIS -->
+      <fieldset>
+        <legend>informaçôes da sua conta</legend>
+
+        <div>
+          <label for="nome">Nome de usuario</label>
+          <input id="nome" name="nome" type="text" required
+                 minlength="3" maxlength="100"
+                 autocomplete="name" placeholder="usuario" />
+        </div>
+
+        <div>
+          <label for="cpf">CPF</label>
+          <input id="cpf" name="cpf" type="text" inputmode="numeric" required
+                 pattern="^\d{3}\.?\d{3}\.?\d{3}-?\d{2}$"
+                 title="Formato: 000.000.000-00"
+                 autocomplete="off" placeholder="000.000.000-00" />
+        </div>
+
+        <div>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required
+                 autocomplete="email" placeholder="seuemail@exemplo.com" />
+        </div>
+
+        <div>
+          <label>senha</label>
+          <input
+                 inputmode="text"
+                 id="senha" name="senha" type="password" required
+                autocomplete="senha" placeholder="Digite sua senha" />
+        </div>
+</fieldset>
+
+
+      <!-- AÇÕES -->
+      <div>
+        <button type="submit">Fazer login</button>
+        <button type="reset">Limpar</button>
+      </div>
+    </form>
+  </main>
+
+<footer>
+      <div class="container footer-inner">
+        <div>© <strong>Juan pablo — Front‑End</strong> — Projeto Final</div>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📸@juanzin_k7l</a>
+          <a href="#" aria-label="LinkedIn"><br>🔗tiktok com @juanzink7l</a>
+          <a href="#" aria-label="GitHub"><br>🐙https://github.com/juanzink7l?tab=repositories</a>
+        </div>
+      </div>
+    </footer>
+
+
+
+<button onclick="voltarAoTopo()" id="btnTopo" title="Voltar ao topo">↑</button>
+<script>
+  // Mostra o botão quando rola para baixo
+  window.onscroll = function () {
+    const botao = document.getElementById("btnTopo");
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      botao.style.display = "block";
+    } else {
+      botao.style.display = "none";
+    }
+  };
+
+  // Função para voltar ao topo
+  function voltarAoTopo() {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  }
+</script>
+</body>
+</html>
